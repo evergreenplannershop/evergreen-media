@@ -1,0 +1,17 @@
+{
+ "reels_scheduled": [
+  "reel-01",
+  "reel-02",
+  "reel-03",
+  "reel-14"
+ ],
+ "last_reel_at": "2026-12-09T19:00:00+01:00",
+ "pins_scheduled": [],
+ "last_pin_at": null,
+ "buffer_post_ids": {
+  "reel-01": "6b14c35e6f7991d6c50305c4",
+  "reel-02": "6b14c3731835e1e9e908aaf4",
+  "reel-03": "6b14c3748f3fff7d72ad466c",
+  "reel-14": "6b14c3746f7991d6c5030b73"
+ }
+}
