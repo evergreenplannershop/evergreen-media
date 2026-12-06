@@ -25,8 +25,11 @@
   "pin-02": "6b14c6e6917a597feb7d0c54",
   "pin-03": "6b14c6e6917a597feb7d0c8b",
   "pin-19": "6b14c6e76f7991d6c5047cac",
-  "pin-04": "6b14c6e78f3fff7d72aea932"
+  "pin-04": "6b14c6e78f3fff7d72aea932",
+  "post-01": "6b152c0e6f7991d6c53014e0"
  },
- "posts_scheduled": [],
- "last_post_at": null
+ "posts_scheduled": [
+  "post-01"
+ ],
+ "last_post_at": "2026-12-06T12:00:00+01:00"
 }
