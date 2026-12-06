@@ -1,5 +1,5 @@
 {
- "about": "Posting plan for The Evergreen Planner. Instagram reels: one per day at 19:00 Europe/Sarajevo. Instagram picture posts: one per day at 12:00. Pinterest pins: four per day at 09:00, 13:00, 17:00 and 21:00.",
+ "about": "Posting plan for The Evergreen Planner. Instagram reels: one per day at 19:00 Europe/Sarajevo. Instagram picture posts: one per day at 12:00. Pinterest pins: six per day at 09:00, 13:00, 16:00, 19:00, 22:00 and 01:00. TikTok (when tiktok_channel is set): one reel per day at 20:00, in the order of tiktok_reels.",
  "instagram_channel": "6b14be038541f09ecb6067b6",
  "pinterest_channel": "6b14be1d8541f09ecb606848",
  "organization": "6b14af33f4c7640bdcc3c1d9",
@@ -310,11 +310,29 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-122",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-122.png",
+   "title": "Habit Tracker Ideas: 8 Habits to Track in 2027",
+   "text": "Easy habit tracker ideas for a healthier, calmer year. Track them all on one monthly page. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Habits to track in 2027 checklist",
+   "board": "Habit Tracker Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-06",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-06.png",
    "title": "Minimalist Digital Planner in 3 Colours – Sage, Blush & Slate",
    "text": "Choose your favourite or switch with the seasons. All 3 colourways of this undated digital planner are included in one download. Shop the planner →",
    "alt": "Monthly calendar page shown in blush, sage and slate colourways",
+   "board": "Digital Planner Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-123",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-123.png",
+   "title": "Undated Planner – Why Your Planner Isn't Working",
+   "text": "Dated planners waste pages every time you fall behind. An undated planner lets you start any month. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Text: Your planner isn't the problem. The dates are.",
    "board": "Digital Planner Ideas",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
@@ -328,6 +346,15 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-124",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-124.png",
+   "title": "Habit Tracker Ideas – Printable Checklist",
+   "text": "Easy habit tracker ideas for a healthier, calmer year. Track them all on one monthly page. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Habits to track in 2027 checklist",
+   "board": "Habit Tracker Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-08",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-08.png",
    "title": "Savings Goal Tracker – Digital Planner Page for iPad",
@@ -337,11 +364,29 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-125",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-125.png",
+   "title": "Undated Planner – GoodNotes & Notability",
+   "text": "Dated planners waste pages every time you fall behind. An undated planner lets you start any month. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Text: Your planner isn't the problem. The dates are.",
+   "board": "Digital Planner Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-09",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-09.png",
    "title": "Debt Payoff Tracker Template – Digital Budget Planner",
    "text": "List every debt, track your minimum payments and colour in your payoff progress. Part of a 126-page undated digital planner. Shop the planner →",
    "alt": "Debt payoff tracker page with a progress thermometer",
+   "board": "Budget Planner",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-126",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-126.png",
+   "title": "Budget Categories List: 8 Categories Everyone Needs",
+   "text": "A simple list of budget categories to start your monthly budget. Includes a free-to-use layout idea. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Budget categories everyone needs checklist",
    "board": "Budget Planner",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
@@ -355,12 +400,30 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-127",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-127.png",
+   "title": "Reusable Undated Planner – Stop Buying a New One Every Year",
+   "text": "One undated digital planner you can reuse every year, in GoodNotes, Notability or print. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Text: Stop buying a new planner every January.",
+   "board": "Digital Planner Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-11",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-11.png",
    "title": "Daily Planner Page for iPad – Hourly Schedule & To-Do List",
    "text": "A minimalist daily planner page with an hourly schedule, top 3 priorities, to-do list, water tracker and gratitude notes. Shop the planner →",
    "alt": "Daily planner page with hourly schedule and to-do list",
    "board": "iPad Planner Layouts",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-128",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-128.png",
+   "title": "Budget Categories List – Printable Checklist",
+   "text": "A simple list of budget categories to start your monthly budget. Includes a free-to-use layout idea. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Budget categories everyone needs checklist",
+   "board": "Budget Planner",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
@@ -373,12 +436,30 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-129",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-129.png",
+   "title": "Reusable Undated Planner – GoodNotes & Notability",
+   "text": "One undated digital planner you can reuse every year, in GoodNotes, Notability or print. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Text: Stop buying a new planner every January.",
+   "board": "Digital Planner Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-13",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-13.png",
    "title": "Year at a Glance Template – Undated Yearly Overview Planner",
    "text": "See all 12 months on one page and tap any month to jump straight to it. Part of a hyperlinked undated digital planner. Shop the planner →",
    "alt": "Year at a glance page with 12 mini monthly calendars",
    "board": "iPad Planner Layouts",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-130",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-130.png",
+   "title": "Morning Routine Ideas: 7 Habits for a Calm Morning",
+   "text": "A simple morning routine checklist to start every day calm and focused. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Morning routine ideas checklist",
+   "board": "Digital Planner Ideas",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
@@ -391,12 +472,30 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-131",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-131.png",
+   "title": "Digital Planner vs Paper Planner – Save Money Every Year",
+   "text": "Why a reusable digital planner costs less than buying a paper planner every year. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Text: Paper planner: $40 every year. This one: $12 once.",
+   "board": "Digital Planner Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-15",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-15.png",
    "title": "Reading Log Template – Digital Reading Tracker for GoodNotes",
    "text": "Log 24 books with authors, start and finish dates and star ratings. Included in an undated all-in-one digital planner. Shop the planner →",
    "alt": "Reading list page with title, author and rating columns",
    "board": "GoodNotes Templates",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-132",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-132.png",
+   "title": "Morning Routine Ideas – Printable Checklist",
+   "text": "A simple morning routine checklist to start every day calm and focused. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Morning routine ideas checklist",
+   "board": "Digital Planner Ideas",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
@@ -409,6 +508,15 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-133",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-133.png",
+   "title": "Digital Planner vs Paper Planner – GoodNotes & Notability",
+   "text": "Why a reusable digital planner costs less than buying a paper planner every year. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Text: Paper planner: $40 every year. This one: $12 once.",
+   "board": "Digital Planner Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-17",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-17.png",
    "title": "Pink Digital Planner – Aesthetic Undated Planner for iPad",
@@ -418,11 +526,29 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-134",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-134.png",
+   "title": "Sunday Reset Checklist for a Calm, Organised Week",
+   "text": "Your weekly Sunday reset routine in 7 steps. Plan, prep and start Monday ready. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Sunday reset checklist checklist",
+   "board": "iPad Planner Layouts",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-18",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-18.png",
    "title": "Minimalist Blue Digital Planner – Undated iPad Planner",
    "text": "A calm slate blue digital planner with clean layouts. Undated and hyperlinked, with sage and blush colourways included. Shop the planner →",
    "alt": "Slate blue monthly planner page",
+   "board": "Digital Planner Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-135",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-135.png",
+   "title": "Planner That Never Expires – Start Any Month",
+   "text": "Fell off your planner? An undated planner lets you pick it back up any month without wasted pages. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Text: January you buys a planner. February you forgets.",
    "board": "Digital Planner Ideas",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
@@ -436,12 +562,30 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-136",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-136.png",
+   "title": "Sunday Reset Checklist for a Calm, Organised Week – Printable Checklist",
+   "text": "Your weekly Sunday reset routine in 7 steps. Plan, prep and start Monday ready. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Sunday reset checklist checklist",
+   "board": "iPad Planner Layouts",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-21",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-21.png",
    "title": "Hyperlinked GoodNotes Planner – Clickable Tabs & Index",
    "text": "Every page is linked: tap the month tabs, index and buttons to jump anywhere in seconds. Works in GoodNotes, Notability and more. Shop the planner →",
    "alt": "Planner index page with clickable month and section links",
    "board": "GoodNotes Templates",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-137",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-137.png",
+   "title": "Planner That Never Expires – GoodNotes & Notability",
+   "text": "Fell off your planner? An undated planner lets you pick it back up any month without wasted pages. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Text: January you buys a planner. February you forgets.",
+   "board": "Digital Planner Ideas",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
@@ -454,12 +598,30 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-138",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-138.png",
+   "title": "Weekly Review Questions for Your Planner",
+   "text": "Six weekly reflection questions to ask every Sunday. Perfect for journaling or planning. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Weekly review questions checklist",
+   "board": "Digital Planner Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-23",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-23.png",
    "title": "Aesthetic Habit Tracker – Pink, Green & Blue Digital Templates",
    "text": "A monthly habit and mood tracker in three calm colourways. Undated and ready for GoodNotes or Notability. Shop the planner →",
    "alt": "Habit tracker page in blush, sage and slate",
    "board": "Habit Tracker Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-139",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-139.png",
+   "title": "Brain Dump Planner – Daily Planner for a Clear Mind",
+   "text": "Get everything out of your head and into a simple daily planner page. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Text: Your brain is for having ideas, not holding them.",
+   "board": "Digital Planner Ideas",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
@@ -472,6 +634,15 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-140",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-140.png",
+   "title": "Weekly Review Questions for Your Planner – Printable Checklist",
+   "text": "Six weekly reflection questions to ask every Sunday. Perfect for journaling or planning. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Weekly review questions checklist",
+   "board": "Digital Planner Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-26",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-26.png",
    "title": "Grocery List Template – Digital Shopping List for GoodNotes",
@@ -481,11 +652,29 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-141",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-141.png",
+   "title": "Brain Dump Planner – GoodNotes & Notability",
+   "text": "Get everything out of your head and into a simple daily planner page. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Text: Your brain is for having ideas, not holding them.",
+   "board": "Digital Planner Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-27",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-27.png",
    "title": "Monthly Budget Template – Minimalist Digital Budget Planner",
    "text": "A clean monthly budget page with planned vs actual columns for income, savings and expenses. Shop the planner →",
    "alt": "Slate monthly budget planner page",
+   "board": "Budget Planner",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-142",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-142.png",
+   "title": "7 Easy Ways to Save Money Every Month",
+   "text": "Practical money saving tips you can start this month, with a savings tracker to stay motivated. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Ways to save money monthly checklist",
    "board": "Budget Planner",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
@@ -499,12 +688,30 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-143",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-143.png",
+   "title": "Budget Planner That Shows Where Your Money Goes",
+   "text": "A monthly budget planner with planned vs actual columns so you always know where your money goes. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Text: Where did my money go? Now I know.",
+   "board": "Budget Planner",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-29",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-29.png",
    "title": "Monthly Habit Tracker – 31-Day Digital Habit Tracker Template",
    "text": "Track 10 habits for 31 days, plus a mood tracker and monthly review. Undated digital planner page. Shop the planner →",
    "alt": "Blush habit tracker page with 31-day circles",
    "board": "Habit Tracker Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-144",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-144.png",
+   "title": "7 Easy Ways to Save Money Every Month – Printable Checklist",
+   "text": "Practical money saving tips you can start this month, with a savings tracker to stay motivated. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Ways to save money monthly checklist",
+   "board": "Budget Planner",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
@@ -517,11 +724,29 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-145",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-145.png",
+   "title": "Budget Planner That Shows Where Your Money Goes – GoodNotes & Notability",
+   "text": "A monthly budget planner with planned vs actual columns so you always know where your money goes. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Text: Where did my money go? Now I know.",
+   "board": "Budget Planner",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-31",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-31.png",
    "title": "Home Management Planner – Meal, Grocery, Bill & Savings Pages",
    "text": "Keep your household on track with meal plans, grocery lists, a bill tracker and savings goals, all in one digital planner. Shop the planner →",
    "alt": "Meal, grocery, bill and savings planner pages",
+   "board": "Digital Planner Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-146",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-146.png",
+   "title": "Goal Ideas for 2027: 7 Goals Worth Setting",
+   "text": "Realistic goal ideas for the new year, plus a goal setting page to plan them. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Goal ideas for 2027 checklist",
    "board": "Digital Planner Ideas",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
@@ -535,11 +760,29 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-147",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-147.png",
+   "title": "Habit Tracker for a Better Year – Monthly Habit Tracker",
+   "text": "Track 10 habits a month and watch small changes add up over a year. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Text: Small habits. Big year.",
+   "board": "Habit Tracker Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-33",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-33.png",
    "title": "Reusable Digital Planner – Undated, Never Expires",
    "text": "Stop buying a new planner every year. This undated digital planner works for any year, any month, any app. Shop the planner →",
    "alt": "Sage weekly planner page",
+   "board": "Digital Planner Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-148",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-148.png",
+   "title": "Goal Ideas for 2027 – Printable Checklist",
+   "text": "Realistic goal ideas for the new year, plus a goal setting page to plan them. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Goal ideas for 2027 checklist",
    "board": "Digital Planner Ideas",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
@@ -553,6 +796,15 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-149",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-149.png",
+   "title": "Habit Tracker for a Better Year – GoodNotes & Notability",
+   "text": "Track 10 habits a month and watch small changes add up over a year. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Text: Small habits. Big year.",
+   "board": "Habit Tracker Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-35",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-35.png",
    "title": "Daily Planner Template in 3 Colours – GoodNotes & Notability",
@@ -562,11 +814,29 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-150",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-150.png",
+   "title": "Reading Habits: 6 Ways to Read More Books",
+   "text": "Simple ways to read more this year, with a reading log to track every book. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Reading habits that stick checklist",
+   "board": "GoodNotes Templates",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-036",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-036.png",
    "title": "Undated Monthly Calendar for iPad – Digital Planner Template",
    "text": "Write your own dates and start any month. Monthly calendar with focus, important dates and to-do boxes. Part of The Evergreen Planner: 126 hyperlinked pages for GoodNotes, Notability or print. Shop the planner →",
    "alt": "Monthly calendar page from The Evergreen Planner (sage)",
+   "board": "iPad Planner Layouts",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-151",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-151.png",
+   "title": "Sunday Reset Planner – Weekly Planning Routine",
+   "text": "The weekly planner layout behind a calm 15-minute Sunday reset. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Text: The Sunday reset that changed my whole week.",
    "board": "iPad Planner Layouts",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
@@ -580,12 +850,30 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-152",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-152.png",
+   "title": "Reading Habits – Printable Checklist",
+   "text": "Simple ways to read more this year, with a reading log to track every book. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Reading habits that stick checklist",
+   "board": "GoodNotes Templates",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-038",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-038.png",
    "title": "Digital Budget Planner for iPad – Monthly Budget Pages",
    "text": "Plan income, expenses, savings and debt every month with planned vs actual columns. Part of The Evergreen Planner: 126 hyperlinked pages for GoodNotes, Notability or print. Get the planner →",
    "alt": "Monthly budget page from The Evergreen Planner (sage)",
    "board": "Budget Planner",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-153",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-153.png",
+   "title": "Sunday Reset Planner – GoodNotes & Notability",
+   "text": "The weekly planner layout behind a calm 15-minute Sunday reset. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Text: The Sunday reset that changed my whole week.",
+   "board": "iPad Planner Layouts",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
@@ -598,11 +886,29 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-154",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-154.png",
+   "title": "Meal Prep for Beginners: 6 Simple Steps",
+   "text": "An easy meal prep routine for beginners, with a weekly meal planner and grocery list. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Meal prep for beginners checklist",
+   "board": "GoodNotes Templates",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-040",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-040.png",
    "title": "Daily Planner Page for iPad – Hourly Schedule Template",
    "text": "Hourly schedule, top 3, to-do list, water tracker and gratitude on one page. Part of The Evergreen Planner: 126 hyperlinked pages for GoodNotes, Notability or print. Instant download →",
    "alt": "Daily page page from The Evergreen Planner (sage)",
+   "board": "iPad Planner Layouts",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-155",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-155.png",
+   "title": "Undated Monthly Planner – Start Any Month of the Year",
+   "text": "An undated monthly planner you can start any time of year. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Text: Start in March. Start in July. Start today.",
    "board": "iPad Planner Layouts",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
@@ -616,12 +922,30 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-156",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-156.png",
+   "title": "Meal Prep for Beginners – Printable Checklist",
+   "text": "An easy meal prep routine for beginners, with a weekly meal planner and grocery list. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Meal prep for beginners checklist",
+   "board": "GoodNotes Templates",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-042",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-042.png",
    "title": "Goal Setting Template – Yearly Goals Planner Page",
    "text": "Set goals in six areas of life with a word for the year and a reason for each. Part of The Evergreen Planner: 126 hyperlinked pages for GoodNotes, Notability or print. Shop the planner →",
    "alt": "Goals page from The Evergreen Planner (sage)",
    "board": "Digital Planner Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-157",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-157.png",
+   "title": "Undated Monthly Planner – GoodNotes & Notability",
+   "text": "An undated monthly planner you can start any time of year. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Text: Start in March. Start in July. Start today.",
+   "board": "iPad Planner Layouts",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
@@ -634,12 +958,30 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-158",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-158.png",
+   "title": "Study Habits for Students: 6 Tips That Work",
+   "text": "Study tips for students, with a weekly planner to keep track of deadlines. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Study habits for students checklist",
+   "board": "GoodNotes Templates",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-044",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-044.png",
    "title": "Debt Payoff Tracker – Printable & Digital Debt Planner",
    "text": "List debts, track minimum payments and colour in your payoff progress. Part of The Evergreen Planner: 126 hyperlinked pages for GoodNotes, Notability or print. Get the planner →",
    "alt": "Debt payoff page from The Evergreen Planner (sage)",
    "board": "Budget Planner",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-159",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-159.png",
+   "title": "Hyperlinked Digital Planner – 126 Clickable Pages",
+   "text": "Every page in this digital planner is hyperlinked, so you can jump anywhere with a tap. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Text: 126 pages. All clickable. One download.",
+   "board": "GoodNotes Templates",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
@@ -652,11 +994,29 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-160",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-160.png",
+   "title": "Study Habits for Students – Printable Checklist",
+   "text": "Study tips for students, with a weekly planner to keep track of deadlines. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Study habits for students checklist",
+   "board": "GoodNotes Templates",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-046",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-046.png",
    "title": "Weekly Meal Planner Template – Digital & Printable",
    "text": "Plan breakfast, lunch, dinner and snacks for the week, with prep-ahead notes. Part of The Evergreen Planner: 126 hyperlinked pages for GoodNotes, Notability or print. Instant download →",
    "alt": "Meal planner page from The Evergreen Planner (sage)",
+   "board": "GoodNotes Templates",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-161",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-161.png",
+   "title": "Hyperlinked Digital Planner – GoodNotes & Notability",
+   "text": "Every page in this digital planner is hyperlinked, so you can jump anywhere with a tap. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Text: 126 pages. All clickable. One download.",
    "board": "GoodNotes Templates",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
@@ -670,12 +1030,30 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-162",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-162.png",
+   "title": "Self Care Ideas: 7 Simple Ways to Recharge",
+   "text": "Easy self care ideas to add to your habit tracker this month. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Self care ideas checklist",
+   "board": "Habit Tracker Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-048",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-048.png",
    "title": "Reading Log Template – Book Tracker for GoodNotes",
    "text": "Log 24 books with dates and star ratings. Part of The Evergreen Planner: 126 hyperlinked pages for GoodNotes, Notability or print. Shop the planner →",
    "alt": "Reading log page from The Evergreen Planner (sage)",
    "board": "GoodNotes Templates",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-163",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-163.png",
+   "title": "Self Care Ideas – Printable Checklist",
+   "text": "Easy self care ideas to add to your habit tracker this month. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Self care ideas checklist",
+   "board": "Habit Tracker Ideas",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
@@ -688,12 +1066,30 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-164",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-164.png",
+   "title": "Things to Track in Your Planner: 8 Ideas",
+   "text": "What to track in your planner to understand your habits, money and mood. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Things to track in your planner checklist",
+   "board": "Habit Tracker Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-050",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-050.png",
    "title": "Aesthetic Digital Planner – Undated iPad Planner in 3 Colours",
    "text": "A soft, aesthetic undated digital planner in sage, blush and slate. Part of The Evergreen Planner: 126 hyperlinked pages for GoodNotes, Notability or print. Get the planner →",
    "alt": "Cover page from The Evergreen Planner (sage)",
    "board": "Digital Planner Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-165",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-165.png",
+   "title": "Things to Track in Your Planner – Printable Checklist",
+   "text": "What to track in your planner to understand your habits, money and mood. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Things to track in your planner checklist",
+   "board": "Habit Tracker Ideas",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
@@ -706,12 +1102,30 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-166",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-166.png",
+   "title": "Productivity Tips: 6 Habits for Getting More Done",
+   "text": "Simple productivity tips that work, with a daily planner page to time-block your day. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Productivity tips checklist",
+   "board": "Digital Planner Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-052",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-052.png",
    "title": "Weekly Planner Layout for GoodNotes in Blush",
    "text": "60 undated weekly spreads with daily boxes and top priorities. Monday start. Part of The Evergreen Planner: 126 hyperlinked pages for GoodNotes, Notability or print. Instant download →",
    "alt": "Weekly spread page from The Evergreen Planner (blush)",
    "board": "iPad Planner Layouts",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-167",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-167.png",
+   "title": "Productivity Tips – Printable Checklist",
+   "text": "Simple productivity tips that work, with a daily planner page to time-block your day. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Productivity tips checklist",
+   "board": "Digital Planner Ideas",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
@@ -724,12 +1138,30 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-168",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-168.png",
+   "title": "New Month Checklist: Plan Your Month in 6 Steps",
+   "text": "A monthly planning checklist for a fresh start every month. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "New month checklist checklist",
+   "board": "iPad Planner Layouts",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-054",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-054.png",
    "title": "Habit Tracker Template for GoodNotes in Blush",
    "text": "Track up to 10 habits for 31 days, plus mood and a monthly review. Part of The Evergreen Planner: 126 hyperlinked pages for GoodNotes, Notability or print. Shop the planner →",
    "alt": "Habit tracker page from The Evergreen Planner (blush)",
    "board": "Habit Tracker Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-169",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-169.png",
+   "title": "New Month Checklist – Printable Checklist",
+   "text": "A monthly planning checklist for a fresh start every month. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "New month checklist checklist",
+   "board": "iPad Planner Layouts",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
@@ -742,12 +1174,30 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-170",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-170.png",
+   "title": "Monthly Bills List: 8 Bills to Track",
+   "text": "A monthly bills checklist so you never miss a payment. Track them all in one bill tracker. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Bills to track every month checklist",
+   "board": "Budget Planner",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-056",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-056.png",
    "title": "Year at a Glance Planner Page in Blush",
    "text": "All 12 months on one page, each linked to its monthly calendar. Part of The Evergreen Planner: 126 hyperlinked pages for GoodNotes, Notability or print. Get the planner →",
    "alt": "Year at a glance page from The Evergreen Planner (blush)",
    "board": "iPad Planner Layouts",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-171",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-171.png",
+   "title": "Monthly Bills List – Printable Checklist",
+   "text": "A monthly bills checklist so you never miss a payment. Track them all in one bill tracker. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Bills to track every month checklist",
+   "board": "Budget Planner",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
@@ -760,11 +1210,29 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-172",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-172.png",
+   "title": "How to Become Debt Free: 6 Steps",
+   "text": "A simple debt payoff plan with a tracker to colour in your progress. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Steps to become debt free checklist",
+   "board": "Budget Planner",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-058",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-058.png",
    "title": "Savings Tracker Template – Undated Planner",
    "text": "Track 4 savings goals with colour-in circles and a deposit log. Part of The Evergreen Planner: 126 hyperlinked pages for GoodNotes, Notability or print. Instant download →",
    "alt": "Savings tracker page from The Evergreen Planner (sage)",
+   "board": "Budget Planner",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-173",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-173.png",
+   "title": "How to Become Debt Free – Printable Checklist",
+   "text": "A simple debt payoff plan with a tracker to colour in your progress. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Steps to become debt free checklist",
    "board": "Budget Planner",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
@@ -778,12 +1246,30 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-174",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-174.png",
+   "title": "Evening Routine Ideas for Better Sleep",
+   "text": "A calm evening routine checklist to end the day well and sleep better. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Evening routine ideas checklist",
+   "board": "Digital Planner Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-060",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-060.png",
    "title": "Bill Payment Tracker – Undated Planner",
    "text": "Track up to 18 bills across 12 months with due dates and checkboxes. Part of The Evergreen Planner: 126 hyperlinked pages for GoodNotes, Notability or print. Shop the planner →",
    "alt": "Bill tracker page from The Evergreen Planner (sage)",
    "board": "Budget Planner",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-175",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-175.png",
+   "title": "Evening Routine Ideas for Better Sleep – Printable Checklist",
+   "text": "A calm evening routine checklist to end the day well and sleep better. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Evening routine ideas checklist",
+   "board": "Digital Planner Ideas",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
@@ -796,12 +1282,30 @@
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
+   "id": "pin-176",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-176.png",
+   "title": "How to Plan Your Year in 5 Steps",
+   "text": "A simple yearly planning routine with a year-at-a-glance page. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Plan your year in 5 steps checklist",
+   "board": "Digital Planner Ideas",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
    "id": "pin-062",
    "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-062.png",
    "title": "Grocery List Template – Undated Planner",
    "text": "A grocery list with 8 store sections and checkboxes. Part of The Evergreen Planner: 126 hyperlinked pages for GoodNotes, Notability or print. Get the planner →",
    "alt": "Grocery list page from The Evergreen Planner (sage)",
    "board": "GoodNotes Templates",
+   "link": "https://evergreenplanner.gumroad.com/l/planner"
+  },
+  {
+   "id": "pin-177",
+   "url": "https://raw.githubusercontent.com/evergreenplannershop/evergreen-media/media/pins/pin-177.png",
+   "title": "How to Plan Your Year in 5 Steps – Printable Checklist",
+   "text": "A simple yearly planning routine with a year-at-a-glance page. Part of The Evergreen Planner, an undated digital planner with 126 hyperlinked pages. Shop the planner →",
+   "alt": "Plan your year in 5 steps checklist",
+   "board": "Digital Planner Ideas",
    "link": "https://evergreenplanner.gumroad.com/l/planner"
   },
   {
