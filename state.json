@@ -6,12 +6,25 @@
   "reel-14"
  ],
  "last_reel_at": "2026-12-09T19:00:00+01:00",
- "pins_scheduled": [],
- "last_pin_at": null,
+ "pins_scheduled": [
+  "pin-01",
+  "pin-24",
+  "pin-02",
+  "pin-03",
+  "pin-19",
+  "pin-04"
+ ],
+ "last_pin_at": "2026-12-08T10:00:00+01:00",
  "buffer_post_ids": {
   "reel-01": "6b14c35e6f7991d6c50305c4",
   "reel-02": "6b14c3731835e1e9e908aaf4",
   "reel-03": "6b14c3748f3fff7d72ad466c",
-  "reel-14": "6b14c3746f7991d6c5030b73"
+  "reel-14": "6b14c3746f7991d6c5030b73",
+  "pin-01": "6b14c6d3b4760ec00e38f93a",
+  "pin-24": "6b14c6e58f3fff7d72aea89e",
+  "pin-02": "6b14c6e6917a597feb7d0c54",
+  "pin-03": "6b14c6e6917a597feb7d0c8b",
+  "pin-19": "6b14c6e76f7991d6c5047cac",
+  "pin-04": "6b14c6e78f3fff7d72aea932"
  }
 }
