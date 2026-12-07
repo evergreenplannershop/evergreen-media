@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evergreen Media</title>
+<meta name="description" content="Evergreen Media builds AI automations that answer leads, run back-office work and publish content for small and mid-sized businesses.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a confident agency website, calm and practical
+   IDEA an evergreen forest that keeps working year-round; automations as a trail of stations through the pines
+   PICTURE a layered pine scene at dusk with a glowing workflow route: lead in, AI agent, CRM, reply sent, a token travelling it
+   COLOUR deep evergreen ground, pine and moss supports, sunlit lime #c8f169 accent; light sections white with evergreen ink
+   TYPE Space Grotesk 600-700 display + Inter text
+   LAYOUT laptop: title across the top, scene full width beneath; phone: title, scene, buttons stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#08140f);--ink:light-dark(#0b2219,#e6f2ea);--soft:light-dark(#4a6157,#9db5a8);--line:light-dark(#d7e4dc,#1f3a2e);--panel:light-dark(#f2f8f4,#0f2219);--deep:#0b2e22;--pine:#14513b;--moss:#2f7a55;--lime:#c8f169;--on-deep:#eaf6ee}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,64px);font-weight:700}
+h2{font-size:clamp(30px,3.6vw,44px);font-weight:700}
+h3{font-size:20px;font-weight:600;line-height:1.2}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(48px,6vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.deep{background:var(--deep);color:var(--on-deep)}
+.deep .soft{color:#a9cbb8}
+.soft{color:var(--soft)}
+.lede{font-size:18px;max-width:58ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px Inter,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,.nav a:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.btn.lime{background:var(--lime);color:#0b2219}
+.btn.ghost{border-color:currentColor;background:transparent;color:inherit}
+/* nav */
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--deep) 94%,transparent);backdrop-filter:blur(8px);color:var(--on-deep)}
+.nav{display:flex;align-items:center;gap:8px 24px;flex-wrap:wrap;padding:12px max(5vw,16px);max-width:1340px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;font:700 20px "Space Grotesk",sans-serif;text-decoration:none;margin-right:auto}
+.links{display:flex;gap:4px 20px;flex-wrap:wrap}
+.links a{text-decoration:none;font-weight:500;padding:8px 0;color:#cfe5d8}
+.links a:hover{color:#fff}
+@media(max-width:720px){.links{display:none}}
+/* hero */
+.hero{background:var(--deep);color:var(--on-deep);padding-top:clamp(40px,6vw,80px);padding-bottom:0}
+.hero-top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.hero-top .lede{color:#cfe5d8}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+@media(max-width:860px){.hero-top{grid-template-columns:minmax(0,1fr)}}
+.scene{position:relative;margin-top:clamp(28px,4vw,48px);margin-left:calc(-1 * max(5vw,16px));margin-right:calc(-1 * max(5vw,16px));height:clamp(300px,38vw,460px)}
+.scene svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.scene text{font:600 15px Inter,sans-serif;paint-order:stroke;stroke:#0b2e22;stroke-width:5px;stroke-linejoin:round}
+.token{offset-path:var(--route);animation:travel 7s linear infinite}
+@keyframes travel{from{offset-distance:0%}to{offset-distance:100%}}
+@media(prefers-reduced-motion:reduce){.token{animation:none;offset-distance:62%}.btn{transition:none}html{scroll-behavior:auto}}
+/* services */
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 48px;align-items:end;margin-bottom:40px}
+@media(max-width:760px){.head{grid-template-columns:minmax(0,1fr)}}
+.grid4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+@media(max-width:700px){.grid4{grid-template-columns:minmax(0,1fr)}}
+.svc{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:28px;display:grid;grid-template-columns:64px minmax(0,1fr);gap:8px 20px;align-content:start}
+.svc svg{grid-row:span 3;width:64px;height:64px}
+.svc ul{margin:8px 0 0;padding-left:18px;color:var(--soft)}
+.svc li{margin:2px 0}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;position:relative;margin-top:8px}
+.step{padding:0 20px 0 0;position:relative}
+.step .dot{width:56px;height:56px;border-radius:50%;background:var(--lime);color:#0b2219;display:grid;place-items:center;font:700 22px "Space Grotesk",sans-serif;position:relative;z-index:1;margin-bottom:18px}
+.step::before{content:"";position:absolute;top:27px;left:56px;right:0;height:2px;background:repeating-linear-gradient(90deg,#4f9a74 0 8px,transparent 8px 14px)}
+.step:last-child::before{display:none}
+.step .wk{font-weight:600;color:var(--lime);margin:6px 0 8px}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 0}.step:nth-child(2)::before{display:none}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}.step::before{display:none}}
+/* calculator */
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:stretch}
+@media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:28px}
+.field{margin-bottom:22px}
+.field:last-child{margin-bottom:0}
+.field label{display:flex;justify-content:space-between;gap:12px;font-weight:600;margin-bottom:8px}
+.field output{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--moss)}
+:root[data-theme=dark] .field output{color:var(--lime)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .field output{color:var(--lime)}}
+input[type=range]{width:100%;height:44px;appearance:none;background:transparent;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:8px;background:linear-gradient(90deg,var(--moss) var(--p,50%),var(--line) var(--p,50%))}
+input[type=range]::-moz-range-track{height:8px;border-radius:8px;background:linear-gradient(90deg,var(--moss) var(--p,50%),var(--line) var(--p,50%))}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:26px;height:26px;border-radius:50%;background:var(--lime);border:3px solid var(--deep);margin-top:-9px}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--lime);border:3px solid var(--deep)}
+.result{background:var(--deep);color:var(--on-deep);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:18px}
+.big{font:700 clamp(44px,6vw,72px)/1 "Space Grotesk",sans-serif;color:var(--lime);font-variant-numeric:tabular-nums;white-space:nowrap}
+.bars{display:grid;gap:10px;margin-top:auto}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr) auto;gap:12px;align-items:center;font-size:15px}
+.bar i{display:block;height:14px;border-radius:7px;background:#3d8a63;transition:width .3s}
+.bar.on i{background:var(--lime)}
+.bar b{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+/* pricing */
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:900px){.plans{grid-template-columns:minmax(0,1fr)}}
+.plan{border:1px solid var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:14px;background:var(--bg)}
+.plan.pick{background:var(--deep);color:var(--on-deep);border-color:var(--deep)}
+.plan.pick .soft{color:#a9cbb8}
+.price{font:700 40px/1 "Space Grotesk",sans-serif;white-space:nowrap}
+.price small{font:500 16px Inter,sans-serif;opacity:.75}
+.plan ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.plan li{padding-left:28px;position:relative}
+.plan li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:50%;background:var(--moss);mask:radial-gradient(circle,#000 0 3px,transparent 3.5px),linear-gradient(#000,#000);mask-composite:exclude;-webkit-mask-composite:xor}
+.plan.pick li::before{background:var(--lime)}
+.plan .btn{margin-top:auto}
+.tag{align-self:flex-start;background:var(--lime);color:#0b2219;font-weight:600;font-size:14px;padding:4px 12px;border-radius:999px}
+.note{font-size:14px;margin-top:20px}
+/* faq + contact */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px 64px}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+details{border-bottom:1px solid var(--line);padding:4px 0}
+summary{cursor:pointer;font:600 18px "Space Grotesk",sans-serif;padding:14px 32px 14px 0;list-style:none;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:10px;font-size:24px;color:var(--moss)}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 16px;color:var(--soft)}
+form{display:grid;gap:16px}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:520px){.row{grid-template-columns:minmax(0,1fr)}}
+form label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input[type=text],input[type=email],select,textarea{font:16px Inter,sans-serif;padding:12px 14px;border-radius:12px;border:1.5px solid #3d6b55;background:#0f3527;color:var(--on-deep);width:100%;min-height:48px}
+textarea{min-height:120px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:8px;border:0;padding:0;margin:0}
+.chips legend{font-weight:600;font-size:15px;margin-bottom:6px;padding:0}
+.chips label{display:flex;align-items:center;gap:8px;font-weight:500;border:1.5px solid #3d6b55;border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer}
+.chips input{accent-color:var(--lime);width:18px;height:18px}
+.chips label:has(input:checked){background:#174a36;border-color:var(--lime)}
+.msg{border-radius:12px;padding:14px 16px;background:#174a36;border:1px solid var(--lime)}
+.msg[hidden]{display:none}
+footer{background:#061a13;color:#a9cbb8;font-size:15px}
+.foot{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
+.foot nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+.foot a{text-decoration:none}
+.foot a:hover{color:#fff}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="nav">
+    <a class="brand" href="#top" aria-label="Evergreen Media home">
+      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 26 14h-5l7 9H4l7-9H6z" fill="#c8f169"/><rect x="14" y="23" width="4" height="7" rx="1" fill="#c8f169"/></svg>
+      Evergreen Media
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#services">Services</a><a href="#process">Process</a><a href="#roi">ROI</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn lime" href="#contact">Book a free audit</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="band hero">
+  <div class="wrap">
+    <div class="hero-top">
+      <h1>AI automations that keep your business growing while you sleep.</h1>
+      <div>
+        <p class="lede">We find the repetitive work slowing your team down, then build AI agents and workflows that answer leads, update your systems and publish content around the clock.</p>
+        <div class="cta"><a class="btn lime" href="#contact">Book a free audit</a><a class="btn ghost" href="#roi">Estimate your savings</a></div>
+      </div>
+    </div>
+    <div class="scene" aria-label="Illustration: a new lead travels through an AI agent into your CRM and comes out as a booked call, set in an evergreen forest at dusk">
+      <svg id="scene" viewBox="0 0 1400 460" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b2e22"/><stop offset="1" stop-color="#174d38"/></linearGradient>
+          <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#e8ff9e" stop-opacity=".55"/><stop offset="1" stop-color="#c8f169" stop-opacity="0"/></radialGradient>
+          <g id="pine"><path d="M0-100 34-40H16L46 8H24L58 60H-58L-24 8H-46L-16-40H-34Z"/><path d="M0-100-34-40H-16L-46 8H-24L-58 60H0Z" fill="#000" opacity=".18"/><rect x="-6" y="60" width="12" height="22" fill="#2a1f14" opacity=".6"/></g>
+        </defs>
+        <rect width="1400" height="460" fill="url(#sky)"/>
+        <circle cx="640" cy="120" r="220" fill="url(#sun)"/>
+        <circle cx="640" cy="120" r="46" fill="#dff7a3" opacity=".9"/>
+        <g id="far" fill="#1d5a42"></g>
+        <g id="mid" fill="#174a36"></g>
+        <path d="M0 380 Q350 350 700 372 T1400 360 V460 H0Z" fill="#0f3a2a"/>
+        <path id="route" d="M220 330 C340 330 360 240 470 240 S640 320 760 300 S900 210 1000 220 S1140 300 1190 300" fill="none" stroke="#c8f169" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round" opacity=".9"/>
+        <g id="stations"></g>
+        <g id="near" fill="#0a2a1e"></g>
+        <circle class="token" r="10" fill="#c8f169" stroke="#0b2e22" stroke-width="3"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="services">
+  <div class="wrap">
+    <div class="head">
+      <h2>Four kinds of work we take off your plate</h2>
+      <p class="lede soft">Every build connects to the tools you already pay for, such as your CRM, inbox, calendar, phone line and social accounts, so nobody has to learn a new system.</p>
+    </div>
+    <div class="grid4" id="svcs"></div>
+  </div>
+</section>
+
+<section class="band deep" id="process">
+  <div class="wrap">
+    <div class="head">
+      <h2>From audit to running automation in about six weeks</h2>
+      <p class="lede soft">A fixed-scope plan, a working pilot before any big commitment, and monthly tuning once it is live.</p>
+    </div>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<section class="band" id="roi">
+  <div class="wrap">
+    <div class="head">
+      <h2>What repetitive work is costing you now</h2>
+      <p class="lede soft">Move the sliders to match your team. The estimate assumes automation handles part of the hours you enter, not all of them, and leaves the rest with your people.</p>
+    </div>
+    <div class="calc">
+      <div class="panel">
+        <div class="field"><label for="ppl">People doing repetitive tasks <output id="o-ppl"></output></label><input type="range" id="ppl" min="1" max="50" value="6"></div>
+        <div class="field"><label for="hrs">Hours each spends on them per week <output id="o-hrs"></output></label><input type="range" id="hrs" min="1" max="30" value="10"></div>
+        <div class="field"><label for="rate">Loaded cost per hour <output id="o-rate"></output></label><input type="range" id="rate" min="15" max="150" step="5" value="40"></div>
+        <div class="field"><label for="share">Share automation can handle <output id="o-share"></output></label><input type="range" id="share" min="20" max="80" step="5" value="50"></div>
+      </div>
+      <div class="result" aria-live="polite">
+        <p>Estimated yearly value of time freed</p>
+        <div class="big" id="r-val"></div>
+        <p class="soft" id="r-sum"></p>
+        <div class="bars" id="bars"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="pricing" style="background:var(--panel)">
+  <div class="wrap">
+    <div class="head">
+      <h2>Simple packages, priced per project</h2>
+      <p class="lede soft">Start with one automation and add more as each one proves its worth. Tool and AI usage fees are billed at cost, with no markup.</p>
+    </div>
+    <div class="plans" id="plans"></div>
+    <p class="note soft">Sample pricing: replace with your own rates before launch.</p>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap two">
+    <div>
+      <h2 style="margin-bottom:24px">Questions we hear first</h2>
+      <div id="faqs"></div>
+    </div>
+    <div class="panel deep" id="contact" style="border:0;background:var(--deep);color:var(--on-deep)">
+      <h2 style="margin-bottom:10px">Book a free 30-minute audit</h2>
+      <p class="soft" style="margin-bottom:24px">Tell us where the time goes. We will come back with the two or three automations most likely to pay for themselves.</p>
+      <form id="form" novalidate>
+        <div class="row">
+          <label for="f-name">Name<input type="text" id="f-name" name="name" autocomplete="name" required></label>
+          <label for="f-email">Work email<input type="email" id="f-email" name="email" autocomplete="email" required></label>
+        </div>
+        <div class="row">
+          <label for="f-co">Company<input type="text" id="f-co" name="company" autocomplete="organization"></label>
+          <label for="f-size">Team size<select id="f-size" name="size"><option>1–10</option><option selected>11–50</option><option>51–200</option><option>200+</option></select></label>
+        </div>
+        <fieldset class="chips"><legend>What would you like automated?</legend>
+          <label><input type="checkbox" name="need" value="Leads"> Lead follow-up</label>
+          <label><input type="checkbox" name="need" value="Support"> Customer support</label>
+          <label><input type="checkbox" name="need" value="Ops"> Back-office</label>
+          <label><input type="checkbox" name="need" value="Content"> Content &amp; social</label>
+        </fieldset>
+        <label for="f-msg">Where does your team lose the most time?<textarea id="f-msg" name="message" placeholder="For example: we copy every web enquiry into our CRM by hand and reply the next morning."></textarea></label>
+        <button class="btn lime" type="submit">Request my audit</button>
+        <p class="msg" id="f-out" role="status" hidden></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band" style="padding-block:40px">
+  <div class="wrap foot">
+    <a class="brand" href="#top" style="margin:0;color:#eaf6ee">
+      <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 26 14h-5l7 9H4l7-9H6z" fill="#c8f169"/><rect x="14" y="23" width="4" height="7" rx="1" fill="#c8f169"/></svg>Evergreen Media
+    </a>
+    <nav aria-label="Footer"><a href="#services">Services</a><a href="#process">Process</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></nav>
+    <p>© <span id="yr"></span> Evergreen Media. AI automation for growing businesses.</p>
+  </div>
+</footer>
+
+<script>
+{
+  const $ = s => document.querySelector(s);
+  const svcs = [
+    {t:'Lead capture & follow-up',d:'Every enquiry gets an answer in minutes, day or night.',l:['Instant replies to web forms, ads and DMs','AI qualifies leads and books calls on your calendar','Contacts and notes logged in your CRM automatically'],i:'M10 40h14l6-14 8 24 6-10h10'},
+    {t:'AI receptionist & support',d:'A trained assistant on chat, email and phone that knows your business.',l:['Answers FAQs from your own documents','Hands tricky cases to a person with full context','Works across website chat, inbox and voice'],i:'M12 18h40v24H30l-10 8v-8h-8z'},
+    {t:'Back-office operations',d:'The copy-paste work between systems, done without errors.',l:['Invoices, quotes and order entry','Reading documents and filling in spreadsheets','Weekly reports compiled and sent automatically'],i:'M16 12h24l8 8v32H16zM24 30h16M24 38h16M24 22h8'},
+    {t:'Content & social media',d:'Ideas, drafts and scheduling handled, with you approving every post.',l:['Turns one video or blog into a week of posts','Drafts in your brand voice for review','Scheduled across channels, with results summarised'],i:'M14 16h36v26H14zM14 42l12-12 8 8 6-6 10 10M38 24a3 3 0 1 0 0 .1'}
+  ];
+  $('#svcs').innerHTML = svcs.map(s => `<article class="svc"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#14513b"/><path d="${s.i}" fill="none" stroke="#c8f169" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>${s.t}</h3><p class="soft">${s.d}</p><ul>${s.l.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+
+  const steps = [
+    {w:'Week 1',t:'Audit',d:'We map how work moves through your team and rank each task by hours saved against effort to build.'},
+    {w:'Weeks 2–4',t:'Build',d:'We build the first automation on your real tools and data, with your team testing it as we go.'},
+    {w:'Weeks 5–6',t:'Launch',d:'It goes live alongside your team, with clear hand-off rules and a dashboard of what it handled.'},
+    {w:'Ongoing',t:'Grow',d:'Monthly reviews tune the prompts, catch edge cases and pick the next task worth automating.'}
+  ];
+  $('#steps').innerHTML = steps.map((s,i) => `<div class="step"><div class="dot">${i+1}</div><h3>${s.t}</h3><p class="wk">${s.w}</p><p class="soft">${s.d}</p></div>`).join('');
+
+  const plans = [
+    {n:'Starter',p:'$2,500',u:'one-time',d:'One focused automation, such as instant lead replies.',f:['Workflow audit call','One automation, built and tested','Connected to two of your tools','30 days of support after launch']},
+    {n:'Growth',p:'$6,500',u:'one-time',d:'A connected system across sales or support.',f:['Full process audit','Up to three automations','AI assistant trained on your documents','Team training session','60 days of support after launch'],pick:true},
+    {n:'Partner',p:'$1,500',u:'per month',d:'An ongoing automation team for continuous improvement.',f:['A new automation every month','Monitoring and prompt tuning','Monthly results report','Priority support']}
+  ];
+  $('#plans').innerHTML = plans.map(p => `<article class="plan${p.pick?' pick':''}">${p.pick?'<span class="tag">Most chosen</span>':''}<h3>${p.n}</h3><div class="price">${p.p} <small>${p.u}</small></div><p class="soft">${p.d}</p><ul>${p.f.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn ${p.pick?'lime':'ghost'}" href="#contact">Start with ${p.n}</a></article>`).join('');
+
+  const faqs = [
+    ['Do we need to change our software?','No. We build on the tools you already use: common CRMs, Google Workspace or Microsoft 365, Slack, your phone system and social accounts. If something has an API or an export, we can usually connect it.'],
+    ['Will AI talk to our customers unsupervised?','Only as much as you choose. Most clients start with AI drafting and a person approving, then let it answer routine questions on its own once they trust it. Anything unusual is always handed to your team.'],
+    ['What about our data?','Automations run in accounts you own, data stays in your systems, and we use AI providers that do not train on your business data. We sign an NDA before the audit if you need one.'],
+    ['How do we know it is working?','Each automation logs what it handled, how long it took and when it passed something to a person. You get a short monthly report with those numbers.'],
+    ['What happens if something breaks?','Every build includes monitoring and alerts. During your support period we fix issues within one business day; Partner clients get priority response.']
+  ];
+  $('#faqs').innerHTML = faqs.map((f,i) => `<details${i===0?' open':''}><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+
+  // calculator
+  const ids = ['ppl','hrs','rate','share'];
+  const money = n => '$' + Math.round(n).toLocaleString('en-US');
+  const fmt = {ppl:v=>v+(v==1?' person':' people'),hrs:v=>v+' h',rate:v=>'$'+v,share:v=>v+'%'};
+  const calc = () => {
+    const v = Object.fromEntries(ids.map(k => { const el=$('#'+k); el.style.setProperty('--p',((el.value-el.min)/(el.max-el.min)*100)+'%'); $('#o-'+k).textContent=fmt[k](+el.value); return [k,+el.value]; }));
+    const hoursYr = v.ppl * v.hrs * 48;
+    const saved = hoursYr * v.share / 100;
+    const value = saved * v.rate;
+    $('#r-val').textContent = money(value);
+    $('#r-sum').textContent = `${Math.round(saved).toLocaleString('en-US')} hours a year back for your team, about ${(saved/1760).toFixed(1)} full-time roles, based on 48 working weeks.`;
+    const rows = [['Now',hoursYr*v.rate,''],['Freed by AI',value,' on']];
+    const max = rows[0][1] || 1;
+    $('#bars').innerHTML = rows.map(r => `<div class="bar${r[2]}"><span>${r[0]}</span><i style="width:${Math.max(4,r[1]/max*100)}%"></i><b>${money(r[1])}</b></div>`).join('');
+  };
+  ids.forEach(k => $('#'+k).addEventListener('input', calc));
+  calc();
+
+  // scene
+  const NS = 'http://www.w3.org/2000/svg';
+  let seed = 7; const rnd = () => (seed = seed*16807 % 2147483647) / 2147483647;
+  const forest = (id, n, y, sMin, sMax) => {
+    const g = document.getElementById(id);
+    for (let i=0;i<n;i++){ const u=document.createElementNS(NS,'use'); const s=sMin+rnd()*(sMax-sMin); u.setAttribute('href','#pine'); u.setAttribute('transform',`translate(${(i+rnd()*.8)*1400/n} ${y+rnd()*24}) scale(${s.toFixed(2)})`); g.appendChild(u); }
+  };
+  forest('far',22,300,.7,1.1); forest('mid',14,350,1,1.5); forest('near',9,440,1.4,2.1);
+  const st = [[220,330,'New lead','M-7 0h14M0-7v14'],[470,240,'AI agent','M-6-4h12v8h-12zM-3 0h.1M3 0h.1'],[760,300,'CRM updated','M-7-5h14M-7 0h14M-7 5h10'],[1000,220,'Reply sent','M-7-5l7 5 7-5v10h-14z'],[1190,300,'Call booked','M-6 0l4 4 8-8']];
+  $('#stations').innerHTML = st.map(([x,y,t,ic],i) => `<g transform="translate(${x} ${y})"><circle r="30" fill="#0b2e22" stroke="#c8f169" stroke-width="3"/><path d="${ic}" fill="none" stroke="#c8f169" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" transform="scale(1.4)"/><text y="${i%2?-46:56}" text-anchor="middle" fill="#eaf6ee">${t}</text></g>`).join('');
+  const tok = document.querySelector('.token');
+  tok.style.setProperty('--route', `path("${document.getElementById('route').getAttribute('d')}")`);
+
+  // form
+  $('#form').addEventListener('submit', e => {
+    e.preventDefault();
+    const out = $('#f-out'), name = $('#f-name').value.trim(), email = $('#f-email').value.trim();
+    out.hidden = false;
+    if (!name || !/^\S+@\S+\.\S+$/.test(email)) { out.textContent = 'Please add your name and a valid work email so we can reply.'; return; }
+    out.textContent = `Thanks, ${name}. This demo form is not connected yet, so nothing was sent. Hook it up to your inbox or CRM before launch.`;
+  });
+  $('#yr').textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
