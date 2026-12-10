@@ -36,9 +36,12 @@
     "pin-14",
     "pin-131",
     "pin-15",
-    "pin-132"
+    "pin-132",
+    "pin-16",
+    "pin-133",
+    "pin-17"
   ],
-  "last_pin_at": "2026-12-11T19:00:00+01:00",
+  "last_pin_at": "2026-12-12T09:00:00+01:00",
   "buffer_post_ids": {
     "reel-01": "6b14c35e6f7991d6c50305c4",
     "reel-02": "6b14c3731835e1e9e908aaf4",
@@ -79,7 +82,10 @@
     "pin-131": "6b1a7202ededef7c06f06703",
     "pin-15": "6b1ac66eb7365a90c6c19408",
     "reel-32": "6b1ac6783d1ab2ccc370eb6e",
-    "pin-132": "6b1ac6783d1ab2ccc370eb79"
+    "pin-132": "6b1ac6783d1ab2ccc370eb79",
+    "pin-16": "6b1b1ad1299f10b829f121c2",
+    "pin-133": "6b1b1ad8ca5a90a286cd622e",
+    "pin-17": "6b1b1ad9299f10b829f1222f"
   },
   "posts_scheduled": [
     "post-01",
